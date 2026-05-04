@@ -199,6 +199,8 @@ h2 {
 	width: 50vh;
 	background-color: white;
 	z-index: 0;
+	text-transform: capitalize;
+
 }
 
 body#slang {

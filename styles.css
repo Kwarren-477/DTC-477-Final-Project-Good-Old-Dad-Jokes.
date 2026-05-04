@@ -128,7 +128,14 @@ button:hover {
 	width: 15vw;
 	z-index: 2;
 	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-	font-size: 30px;
+	font-size: 29px;
+	background-color: #827aee;
+	opacity: 0.5;
+	overflow: hidden;
+	word-wrap: break-word;
+    overflow-wrap: break-word;
+	box-sizing: border-box;
+
 }
 
 

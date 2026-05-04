@@ -80,20 +80,11 @@ document.getElementById("copyJoke").addEventListener("click", function(){
 
 /*save Joke function*/
 
-function copyPassage() {
-  var copyText = document.getElementById("copyJoke");
-
-  window.getSelection().selectAllChildren(copyJokes);
-  document.copy;
-  
-  navigator.clipboard.writeText(copyText.value);
-
-  alert("Copied the text: " + copyText.value);
-
+function saveJokes() {
+  var copytext = document.getElementById(“jokeText”).innerText;
+  navigator.clipboard.writeText(copytext);
+  alert("Copied the text: " + copytext);
 }
-
-    
-
 
 /*Dictonary Def Area*/
 

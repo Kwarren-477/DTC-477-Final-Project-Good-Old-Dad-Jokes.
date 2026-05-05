@@ -13,7 +13,7 @@ const jokeoptions = {
     }
 };
 
-//urband dictoanry api//
+/*urband dictoanry api*/
 
 const slangurl = 'https://urban-dictionary7.p.rapidapi.com/v0/define?term=';
 const slangoptions = {
@@ -44,7 +44,7 @@ async function getData(url, options) {
 }
 
 
-// make function to get jokes
+/*make function to get jokes*/
 function getJokes() {
 
     // clear previous joke, if any
@@ -70,7 +70,7 @@ function getJokes() {
 function saveJokes() {
     var copytext = document.getElementById("jokeText").innerText;
     navigator.clipboard.writeText(copytext);
-     alert("Copied the text: ");
+    alert("Copied the text: ");
 }
 
 /*Dictonary Def Area*/
@@ -80,14 +80,14 @@ function slangSearch(event) {
     let slangWord = document.querySelector("#search").value;
     let slangSearchURL = slangurl + slangWord;
 
-    // fetch new slang
+    /*fetch new slang*/
     getData(slangSearchURL, slangoptions).then(function (result) {
 
         console.log(result);
 
         document.querySelector("#slangHeading h1").innerHTML = slangWord;
         document.querySelector("#slangHeading h2").innerHTML = result.list[0].definition;
-        
+
 
     });
 
@@ -103,9 +103,9 @@ const audio = document.getElementById('laughTrack');
 /* laugh track funcitional*/
 
 button.addEventListener('click', () => {
-  // Restart sound if clicked rapidly
-  audio.currentTime = 0; 
-  audio.play();
+    // Restart sound if clicked rapidly
+    audio.currentTime = 0;
+    audio.play();
 });
 
 
@@ -132,7 +132,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     let slangSearchForm = document.getElementById("slangSearch");
     if (slangSearchForm) {
-        slangSearchForm.addEventListener("submit", function(event) {
+        slangSearchForm.addEventListener("submit", function (event) {
             event.preventDefault();
             console.log("started slang function");
             slangSearch();

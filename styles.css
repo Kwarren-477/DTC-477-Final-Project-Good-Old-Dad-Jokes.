@@ -154,7 +154,7 @@ button:hover {
 
 @keyframes textbox1 {
 	0% {
-		opacity: 0;
+		opacity: 0.2;
 		transform: translate(-60%, -50%);
 	}
 

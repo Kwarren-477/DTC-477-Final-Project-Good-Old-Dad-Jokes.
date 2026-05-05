@@ -70,7 +70,7 @@ function getJokes() {
 function saveJokes() {
     var copytext = document.getElementById("jokeText").innerText;
     navigator.clipboard.writeText(copytext);
-    // alert("Copied the text: " + copytext);
+     alert("Copied the text: ");
 }
 
 /*Dictonary Def Area*/
@@ -95,6 +95,16 @@ function slangSearch(event) {
 
 }
 
+
+/* laugh track*/
+const button = document.getElementById('newJoke');
+const audio = document.getElementById('laughTrack');
+
+button.addEventListener('click', () => {
+  // Restart sound if clicked rapidly
+  audio.currentTime = 0; 
+  audio.play();
+});
 
 
 

@@ -100,6 +100,8 @@ function slangSearch(event) {
 const button = document.getElementById('newJoke');
 const audio = document.getElementById('laughTrack');
 
+/* laugh track funcitional*/
+
 button.addEventListener('click', () => {
   // Restart sound if clicked rapidly
   audio.currentTime = 0; 

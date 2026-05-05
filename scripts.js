@@ -102,7 +102,7 @@ const audio = document.getElementById('laughTrack');
 
 /* laugh track funcitional*/
 
-button.addEventListener('click', () => {
+if (button) button.addEventListener('click', () => {
     // Restart sound if clicked rapidly
     audio.currentTime = 0;
     audio.play();
